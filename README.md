@@ -69,11 +69,11 @@ proficiency claims — yet.</sub>
 
 ## Featured work
 
-<a href="https://github.com/tg20481-cpu/student-management-system--python">
+<a href="https://github.com/tanmaygunjal7/student-management-system--python">
   <img src="assets/card-student-management.svg" alt="Student Management System — academic co-project in Python" width="100%">
 </a>
 
-**[Student Management System (Python)](https://github.com/tg20481-cpu/student-management-system--python)**
+**[Student Management System (Python)](https://github.com/tanmaygunjal7/student-management-system--python)**
 — an SCPL mini-project I co-own as a credited student author. Menu-driven CRUD
 for student records with duplicate-roll and CGPA validation, atomic CSV saves,
 malformed-row recovery, screenshots generated from the real program, and 33
@@ -91,11 +91,11 @@ showcase-only (README and screenshots, no published source):
 
 | Fork (for study) | Original |
 | --- | --- |
-| [beatlo](https://github.com/tg20481-cpu/beatlo) — offline music player concept | [yashdashrath18/beatlo](https://github.com/yashdashrath18/beatlo) |
-| [xevlo](https://github.com/tg20481-cpu/xevlo) — pomodoro timer with ambient sound | [yashdashrath18/xevlo](https://github.com/yashdashrath18/xevlo) |
-| [gathri](https://github.com/tg20481-cpu/gathri) — campus marketplace prototype | [yashdashrath18/gathri](https://github.com/yashdashrath18/gathri) |
-| [approval-guard](https://github.com/tg20481-cpu/approval-guard) — agent approval skill | [yashdashrath18/approval-guard](https://github.com/yashdashrath18/approval-guard) |
-| [cpp-programs](https://github.com/tg20481-cpu/cpp-programs) — C++ practice programs | [yashdashrath18/CPP-Programs](https://github.com/yashdashrath18/CPP-Programs) |
+| [beatlo](https://github.com/tanmaygunjal7/beatlo) — offline music player concept | [yashdashrath18/beatlo](https://github.com/yashdashrath18/beatlo) |
+| [xevlo](https://github.com/tanmaygunjal7/xevlo) — pomodoro timer with ambient sound | [yashdashrath18/xevlo](https://github.com/yashdashrath18/xevlo) |
+| [gathri](https://github.com/tanmaygunjal7/gathri) — campus marketplace prototype | [yashdashrath18/gathri](https://github.com/yashdashrath18/gathri) |
+| [approval-guard](https://github.com/tanmaygunjal7/approval-guard) — agent approval skill | [yashdashrath18/approval-guard](https://github.com/yashdashrath18/approval-guard) |
+| [cpp-programs](https://github.com/tanmaygunjal7/cpp-programs) — C++ practice programs | [yashdashrath18/CPP-Programs](https://github.com/yashdashrath18/CPP-Programs) |
 
 ## Currently exploring
 
@@ -109,14 +109,14 @@ showcase-only (README and screenshots, no published source):
 ## Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=tg20481-cpu&hide_border=true&background=0B0E14&stroke=1F2937&ring=3B82F6&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=93C5FD&sideLabels=9CA3AF&dates=6B7280" alt="Tanmay Gunjal's GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=tanmaygunjal7&hide_border=true&background=0B0E14&stroke=1F2937&ring=3B82F6&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=93C5FD&sideLabels=9CA3AF&dates=6B7280" alt="Tanmay Gunjal's GitHub contribution streak">
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## Connect
 
-- GitHub — [github.com/tg20481-cpu](https://github.com/tg20481-cpu)
+- GitHub — [github.com/tanmaygunjal7](https://github.com/tanmaygunjal7)
 
 <p align="center">
   <sub>Small builds, honest labels, steady progress.</sub>
