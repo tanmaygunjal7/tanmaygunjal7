@@ -1,41 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Tanmay Gunjal — Building at the intersection of Code, AI and Creativity">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Tanmay Gunjal, Computer Science Engineering, Code AI Creativity">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B0E14"/><stop offset="0.55" stop-color="#0D1220"/><stop offset="1" stop-color="#111827"/>
-    </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#3B82F6"><animate attributeName="stop-color" values="#3B82F6;#60A5FA;#3B82F6" dur="7s" repeatCount="indefinite"/></stop>
-      <stop offset="1" stop-color="#8B5CF6"><animate attributeName="stop-color" values="#8B5CF6;#3B82F6;#8B5CF6" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.55" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#14B8A6"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.28"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#FFFFFF" fill-opacity="0.055"/></pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="420" rx="24" fill="url(#dots)"/>
-  <ellipse cx="980" cy="60" rx="380" ry="240" fill="url(#glow)"><animate attributeName="cx" values="980;920;980" dur="11s" repeatCount="indefinite"/></ellipse>
-  <ellipse cx="140" cy="400" rx="320" ry="200" fill="url(#glow)" opacity="0.55"><animate attributeName="cy" values="400;370;400" dur="13s" repeatCount="indefinite"/></ellipse>
-  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
-  <g font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
-    <rect x="72" y="64" width="34" height="3" rx="1.5" fill="url(#accent)"/>
-    <text x="120" y="76" font-size="15" letter-spacing="4" fill="#93C5FD">TANMAY GUNJAL</text>
-    <text x="70" y="168" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#F9FAFB">Building at the intersection</text>
-    <text x="70" y="238" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#F9FAFB">of <tspan fill="url(#accent)">Code, AI</tspan> &amp; Creativity.</text>
-    <g font-size="21" fill="#9CA3AF">
-      <text x="72" y="306" opacity="0">Computer Science Engineering student, learning in public.
-        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="72" y="306" opacity="0">Exploring artificial intelligence and software engineering.
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.36;0.42;0.63;0.69;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="72" y="306" opacity="0">Small, practical projects. Honest progress, one build at a time.
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.69;0.75;0.94;1" dur="12s" repeatCount="indefinite"/></text>
-    </g>
-    <rect x="72" y="338" width="10" height="22" fill="#3B82F6"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
-    <text x="96" y="356" font-size="16" fill="#6B7280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">github.com/tg20481-cpu</text>
-  </g>
-  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.10">
-    <circle cx="1062" cy="318" r="46"><animate attributeName="cy" values="318;306;318" dur="8s" repeatCount="indefinite"/></circle>
-    <circle cx="1062" cy="318" r="28" stroke-opacity="0.16"><animate attributeName="cy" values="318;308;318" dur="8s" repeatCount="indefinite"/></circle>
-    <circle cx="1062" cy="318" r="5" fill="#3B82F6" stroke="none"><animate attributeName="cy" values="318;311;318" dur="8s" repeatCount="indefinite"/></circle>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="#0B0E14" stroke="#1F2937"/>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="url(#grid)"/>
+  <circle cx="1080" cy="-40" r="260" fill="#8B5CF6" opacity="0.16"/>
+  <circle cx="60" cy="380" r="220" fill="#3B82F6" opacity="0.13"/>
+  <circle cx="700" cy="330" r="150" fill="#14B8A6" opacity="0.07"/>
+
+  <text x="64" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="3" fill="#60A5FA">// TANMAYGUNJAL7</text>
+  <text x="60" y="152" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="1" fill="#F8FAFC">TANMAY</text>
+  <text x="60" y="228" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="1" fill="url(#accent)">GUNJAL</text>
+  <rect x="64" y="252" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="292" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#E5E7EB">Computer Science Engineering</text>
+  <text x="64" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="2" fill="#94A3B8">CODE  /  AI  /  CREATIVITY</text>
+
+  <g>
+    <rect x="720" y="64" width="416" height="232" rx="16" fill="#0F172A" fill-opacity="0.92" stroke="#263449"/>
+    <circle cx="748" cy="92" r="6" fill="#F87171"/>
+    <circle cx="772" cy="92" r="6" fill="#FBBF24"/>
+    <circle cx="796" cy="92" r="6" fill="#34D399"/>
+    <text x="824" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748B">tanmay@github: ~</text>
+    <line x1="720" y1="116" x2="1136" y2="116" stroke="#263449"/>
+    <text x="748" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#94A3B8"><tspan fill="#34D399">$</tspan> whoami</text>
+    <text x="748" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#E2E8F0">builder of small, useful things</text>
+    <text x="748" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#94A3B8"><tspan fill="#34D399">$</tspan> focus --now</text>
+    <text x="748" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#93C5FD">python  c++  web  ai</text>
+    <text x="748" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#94A3B8"><tspan fill="#34D399">$</tspan> streak --daily</text>
+    <text x="956" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#C4B5FD">commit</text>
   </g>
 </svg>

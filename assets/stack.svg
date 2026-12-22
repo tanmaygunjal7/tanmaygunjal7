@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Tanmay Gunjal tech stack">
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="0.55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="338" rx="20" fill="#0B0E14" stroke="#1F2937"/>
+<text x="48" y="52" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="3" fill="#94A3B8">THE STACK</text>
+<rect x="48" y="66" width="72" height="4" rx="2" fill="url(#accent)"/>
+<text x="48" y="116" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#60A5FA">LANGUAGES</text>
+<rect x="238" y="92" width="42" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="255" cy="110" r="4" fill="#60A5FA"/>
+<text x="267" y="115" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">C</text>
+<rect x="290" y="92" width="58" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="307" cy="110" r="4" fill="#60A5FA"/>
+<text x="319" y="115" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">C++</text>
+<rect x="358" y="92" width="83" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="375" cy="110" r="4" fill="#60A5FA"/>
+<text x="387" y="115" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Python</text>
+<rect x="451" y="92" width="66" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="468" cy="110" r="4" fill="#60A5FA"/>
+<text x="480" y="115" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Java</text>
+<rect x="527" y="92" width="116" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="544" cy="110" r="4" fill="#60A5FA"/>
+<text x="556" y="115" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">JavaScript</text>
+<rect x="653" y="92" width="116" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="670" cy="110" r="4" fill="#60A5FA"/>
+<text x="682" y="115" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">TypeScript</text>
+<rect x="779" y="92" width="58" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="796" cy="110" r="4" fill="#60A5FA"/>
+<text x="808" y="115" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">SQL</text>
+<text x="48" y="174" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#A78BFA">WEB + APP</text>
+<rect x="238" y="150" width="75" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="255" cy="168" r="4" fill="#A78BFA"/>
+<text x="267" y="173" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">HTML5</text>
+<rect x="323" y="150" width="66" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="340" cy="168" r="4" fill="#A78BFA"/>
+<text x="352" y="173" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">CSS3</text>
+<rect x="399" y="150" width="75" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="416" cy="168" r="4" fill="#A78BFA"/>
+<text x="428" y="173" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">React</text>
+<rect x="484" y="150" width="132" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="501" cy="168" r="4" fill="#A78BFA"/>
+<text x="513" y="173" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">React Native</text>
+<rect x="626" y="150" width="66" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="643" cy="168" r="4" fill="#A78BFA"/>
+<text x="655" y="173" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Expo</text>
+<rect x="702" y="150" width="91" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="719" cy="168" r="4" fill="#A78BFA"/>
+<text x="731" y="173" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Node.js</text>
+<rect x="803" y="150" width="66" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="820" cy="168" r="4" fill="#A78BFA"/>
+<text x="832" y="173" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Vite</text>
+<rect x="879" y="150" width="99" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="896" cy="168" r="4" fill="#A78BFA"/>
+<text x="908" y="173" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Three.js</text>
+<text x="48" y="232" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#2DD4BF">DATA + TOOLS</text>
+<rect x="238" y="208" width="75" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="255" cy="226" r="4" fill="#2DD4BF"/>
+<text x="267" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">MySQL</text>
+<rect x="323" y="208" width="83" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="340" cy="226" r="4" fill="#2DD4BF"/>
+<text x="352" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">SQLite</text>
+<rect x="416" y="208" width="58" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="433" cy="226" r="4" fill="#2DD4BF"/>
+<text x="445" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Git</text>
+<rect x="484" y="208" width="83" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="501" cy="226" r="4" fill="#2DD4BF"/>
+<text x="513" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">GitHub</text>
+<rect x="577" y="208" width="91" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="594" cy="226" r="4" fill="#2DD4BF"/>
+<text x="606" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">VS Code</text>
+<rect x="678" y="208" width="75" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="695" cy="226" r="4" fill="#2DD4BF"/>
+<text x="707" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Linux</text>
+<rect x="763" y="208" width="91" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="780" cy="226" r="4" fill="#2DD4BF"/>
+<text x="792" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Arduino</text>
+<rect x="864" y="208" width="75" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="881" cy="226" r="4" fill="#2DD4BF"/>
+<text x="893" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Figma</text>
+<rect x="949" y="208" width="99" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="966" cy="226" r="4" fill="#2DD4BF"/>
+<text x="978" y="231" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Markdown</text>
+<text x="48" y="290" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F59E0B">CORE CS</text>
+<rect x="238" y="266" width="58" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="255" cy="284" r="4" fill="#F59E0B"/>
+<text x="267" y="289" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">DSA</text>
+<rect x="306" y="266" width="58" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="323" cy="284" r="4" fill="#F59E0B"/>
+<text x="335" y="289" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">OOP</text>
+<rect x="374" y="266" width="66" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="391" cy="284" r="4" fill="#F59E0B"/>
+<text x="403" y="289" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">DBMS</text>
+<rect x="450" y="266" width="173" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="467" cy="284" r="4" fill="#F59E0B"/>
+<text x="479" y="289" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Operating Systems</text>
+<rect x="633" y="266" width="99" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="650" cy="284" r="4" fill="#F59E0B"/>
+<text x="662" y="289" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Networks</text>
+<rect x="742" y="266" width="132" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="759" cy="284" r="4" fill="#F59E0B"/>
+<text x="771" y="289" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Architecture</text>
+<rect x="884" y="266" width="157" height="36" rx="18" fill="#111827" stroke="#263449"/>
+<circle cx="901" cy="284" r="4" fill="#F59E0B"/>
+<text x="913" y="289" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#E5E7EB">Problem Solving</text>
+</svg>
