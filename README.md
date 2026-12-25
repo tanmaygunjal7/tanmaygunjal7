@@ -66,7 +66,7 @@ The basics I am building on, plus what I am actively learning next. Items earn t
 
 From profile README and dotfiles to a portfolio with real PR history, `git bisect`, Git hooks, CI workflows and finally a Mini-Git CLI written from scratch. Basic to advanced, in public, one day at a time.
 
-`[##------------------] Day 01 of 12 — profile shipped`
+`[#######-------------] Day 04 of 12 — dotfiles, learning-log and portfolio shipped`  Days 2-4 were published on 25 Dec 2026: [dotfiles](https://github.com/tanmaygunjal7/dotfiles), [learning-log](https://github.com/tanmaygunjal7/learning-log) and [portfolio](https://github.com/tanmaygunjal7/portfolio).
 
 ---
 
